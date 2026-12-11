@@ -1,0 +1,6 @@
+{
+  "name": "FARMA — Smart Livestock Management",
+  "description": "Enterprise multi-farm, multi-species livestock management, veterinary health, feed, IoT barn monitoring, IDR finance, and offline field operations platform.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
